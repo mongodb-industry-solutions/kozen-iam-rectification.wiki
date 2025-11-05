@@ -48,7 +48,7 @@ By automating IAM Rectification, organizations can build secure, robust database
 
 The IAM Rectification project offers tools tailored for various use cases:
 
-1. [IAM Util Kozen](./IAM-Util-Package.md): A module designed for seamless integration into CI/CD pipelines, supporting both Command Line Interface (CLI) based operations and advanced integrations via the Model Context Protocol (MCP).
+1. [IAM Util Kozen](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/Kozen-Integration): A module designed for seamless integration into CI/CD pipelines, supporting both Command Line Interface (CLI) based operations and advanced integrations via the Model Context Protocol (MCP).
 2. [IAM Util Library](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Util-Package): A Python and JavaScript/TypeScript library for low-level integration.
 3. [IAM Util Demo](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Util-Demo): A GUI-based example application for quick analysis and reference.
 
