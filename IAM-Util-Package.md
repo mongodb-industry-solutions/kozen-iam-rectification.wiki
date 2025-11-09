@@ -119,3 +119,9 @@ By integrating IAM-Util into your MongoDB workflows, you'll save time, improve s
 For more information, visit:  
 - [IAM Util (Node.js) on NPM](https://www.npmjs.com/package/@mongodb-solution-assurance/iam-util)  
 - [IAM Util (Python) on PyPi](https://pypi.org/project/mongodb-solution-assurance-iam-util/)  
+
+---
+
+← Previous: [IAM Rectification via MCP](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Rectification-via-MCP) | Next: [IAM Util Demo](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Util-Demo) →
+
+---

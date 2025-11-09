@@ -136,3 +136,9 @@ For now, you can explore the demo and learn best practices for MongoDB IAM recti
 ### 📚 Reference Resources:  
 - [IAM Demo Repository](https://github.com/mongodb-industry-solutions/mdb-iam-util-demo)  
 - [IAM Util Documentation](https://github.com/mongodb-industry-solutions/mdb-iam-util-node)
+
+---
+
+← Previous: [IAM Util Package](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Util-Package) | Next: — →
+
+---

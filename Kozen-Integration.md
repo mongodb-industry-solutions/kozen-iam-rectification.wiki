@@ -100,3 +100,9 @@ Use this output to adjust IAM configurations efficiently.
   
 **MIT License**
 © MDB SAT
+
+---
+
+← Previous: [Home](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/Home) | Next: [Kozen Module Development](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/Kozen-Module-Development) →
+
+---

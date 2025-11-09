@@ -155,3 +155,9 @@ The CLI is perfect for teams needing command-line control and tailored customiza
 - Kozen IAM Rectification Repository: [GitHub](https://github.com/mongodb-industry-solutions/kozen-iam-rectification)  
 ```
 
+
+---
+
+← Previous: [Kozen Module Development](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/Kozen-Module-Development) | Next: [IAM Rectification via MCP](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Rectification-via-MCP) →
+
+---

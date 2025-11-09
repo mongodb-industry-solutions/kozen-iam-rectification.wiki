@@ -117,3 +117,9 @@ const report = await x509.rectify({
 - Default `permissions` (if omitted): `['search','read','find','insert','update','remove','collMod']`.
 - `protocol` defaults to `mongodb+srv` when `isCluster` is true, otherwise `mongodb`.
 - X.509: if `cert` and `key` are provided (inline PEM), a TLS secure context is created and used.
+
+---
+
+← Previous: [Kozen Integration](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/Kozen-Integration) | Next: [IAM Rectification via CLI](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Rectification-via-CLI) →
+
+---
