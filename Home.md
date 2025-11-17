@@ -77,6 +77,13 @@ For more information on each resource, explore the documentation links:
 2. [IAM Util Library Documentation](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Util-Package)
 3. [IAM Util Demo Application](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/IAM-Util-Demo)
 
+## 🤖 References
+- [IAM Rectification Module through DeepWiki](https://deepwiki.com/mongodb-industry-solutions/kozen-iam-rectification)
+- [Kozen Full Documentation](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
+- [Homepage](https://github.com/mongodb-industry-solutions/kozen-iam-rectification#readme)
+- [Issues](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/issues)
+- [Repository](https://github.com/mongodb-industry-solutions/kozen-iam-rectification)
+
 ---
 
 ← Previous: — | Next: [Kozen Integration](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki/Kozen-Integration) →
