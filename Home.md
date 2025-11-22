@@ -79,7 +79,9 @@ For more information on each resource, explore the documentation links:
 
 ## 🤖 References
 - [IAM Rectification Module through DeepWiki](https://deepwiki.com/mongodb-industry-solutions/kozen-iam-rectification)
-- [Kozen Full Documentation](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
+- [Disclaimer and Usage Policy](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/POLICY)
+- [How to Contribute to Kozen Ecosystem](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Contribute)
+- [Official Kozen Documentation](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
 - [Homepage](https://github.com/mongodb-industry-solutions/kozen-iam-rectification#readme)
 - [Issues](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/issues)
 - [Repository](https://github.com/mongodb-industry-solutions/kozen-iam-rectification)

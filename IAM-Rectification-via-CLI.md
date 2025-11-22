@@ -37,10 +37,10 @@ To perform IAM rectification tasks via Kozen, you must explicitly instruct Kozen
 You can specify the modules to load directly in the CLI command using the `--moduleLoad` option. For example:
 
 ```bash
-kozen --action=iam-rectification:help --moduleLoad=@mongodb-solution-assurance/kozen-trigger,@mongodb-solution-assurance/kozen-iam-rectification
+kozen --action=iam-rectification:help --moduleLoad=@kozen/trigger,@kozen/iam-rectification
 ```
 
-In this example, the **IAM Rectification module** (`@mongodb-solution-assurance/kozen-iam-rectification`) and additional modules such as `@mongodb-solution-assurance/kozen-trigger` are explicitly loaded.
+In this example, the **IAM Rectification module** (`@kozen/iam-rectification`) and additional modules such as `@kozen/trigger` are explicitly loaded.
 
 #### Option 2: Module Loading via Environment Variable
 
@@ -49,7 +49,7 @@ Alternatively, you can load the module by defining the `KOZEN_MODULE_LOAD` envir
 **Environment Variable Example:**
 
 ```bash
-export KOZEN_MODULE_LOAD=@mongodb-solution-assurance/kozen-iam-rectification
+export KOZEN_MODULE_LOAD=@kozen/iam-rectification
 
 # Then execute the command without passing --moduleLoad
 kozen --action=iam-rectification:help

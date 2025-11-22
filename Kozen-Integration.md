@@ -18,12 +18,12 @@ The **Kozen IAM Rectification module** streamlines MongoDB role and permission m
 Install the module via NPM:  
   
 ```bash  
-npm install @mongodb-solution-assurance/kozen-iam-rectification  
+npm install @kozen/iam-rectification  
 ```  
   
 ### Dependencies  
 This module automatically installs all required dependencies, including:  
-- `@mongodb-solution-assurance/kozen`    
+- `@kozen/engine`    
 - `@mongodb-solution-assurance/iam-util`  
   
 ---  

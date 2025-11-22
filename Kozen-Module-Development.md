@@ -3,7 +3,7 @@
 Use the module to populate your Kozen container, then resolve and call the rectification service you need.
 
 ```ts
-import { IAMRectificationModule } from '@mongodb-solution-assurance/kozen-iam-rectification';
+import { IAMRectificationModule } from '@kozen/iam-rectification';
 
 // 1) Register dependencies for your runtime
 const mod = new IAMRectificationModule();
